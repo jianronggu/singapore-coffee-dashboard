@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Singapore Coffee Chains - Market Share</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Dispersed Background Logos -->
+    <div class="background-logos">
+        <img src="logos/starbucks.png" class="logo-bg logo-1" alt="Starbucks">
+        <img src="logos/coffeebean&tealeaf.png" class="logo-bg logo-2" alt="Coffee Bean">
+        <img src="logos/costacoffee.png" class="logo-bg logo-3" alt="Costa">
+        <img src="logos/yakun.png" class="logo-bg logo-4" alt="Ya Kun">
+        <img src="logos/toastbox.png" class="logo-bg logo-5" alt="Toast Box">
+        <img src="logos/luckin.png" class="logo-bg logo-6" alt="Luckin">
+    </div>
+
+    <div class="container">
+        <h1>☕ Singapore Coffee Chains Market Share</h1>
+
+        <div class="tabs-section">
+            <div class="tabs">
+                <button class="tab-button tab-active" onclick="showTab('dashboard')">📊 Dashboard</button>
+                <a href="MARKET_ANALYSIS_REPORT.html" class="tab-button tab-link" target="_blank">📈 Market Analysis Report</a>
+            </div>
+        </div>
+
+        <div id="dashboard" class="tab-content">
+            <h2>Market Distribution</h2>
+            <canvas id="marketChart"></canvas>
+        </div>
+
+        <div class="data-section">
+            <h2>Chain Details & 2026 Strategies</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Chain Name</th>
+                        <th>Market Share (%)</th>
+                        <th>Outlets</th>
+                        <th>Key Strategy 2026</th>
+                    </tr>
+                </thead>
+                <tbody id="dataTable">
+                    <!-- Populated by JavaScript -->
+                </tbody>
+            </table>
+        </div>
+
+        <div class="stock-section">
+            <h2>📈 Real-Time Stock Data</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Company</th>
+                        <th>Ticker</th>
+                        <th>Price ($)</th>
+                        <th>Change</th>
+                        <th>Volume</th>
+                    </tr>
+                </thead>
+                <tbody id="stockTable">
+                    <!-- Populated by JavaScript -->
+                </tbody>
+            </table>
+        </div>
+
+        <div class="news-section">
+            <h2>📰 Coffee News - Singapore</h2>
+            <div id="newsList">
+                <!-- Populated by JavaScript -->
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Last Updated: <span id="timestamp">--:--:--</span></p>
+        </div>
+        </div><!-- Close tab-content -->
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Show the selected tab
+            document.getElementById(tabName).style.display = 'block';
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
